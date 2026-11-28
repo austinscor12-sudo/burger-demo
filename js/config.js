@@ -24,15 +24,15 @@ window.NEGOCIO = {
   // 4 o 5 productos. Los de arriba salen en el fondo principal.
   // foto: ruta en /img o URL. Si no hay foto, muestra el emoji.
   productos: [
-    { id: "clasica", nombre: "La Clásica", precio: 7500, emoji: "🍔", foto: "img/clasica.jpg",
-      desc: "Carne smash 120g, cheddar, lechuga, tomate y salsa de la casa en pan de papa." },
-    { id: "doble", nombre: "Doble Cheddar", precio: 9800, emoji: "🧀", foto: "img/doble.jpg",
-      desc: "Doble carne smash, doble cheddar fundido, pickles y cebolla caramelizada." },
-    { id: "bbq", nombre: "BBQ Bacon", precio: 10200, emoji: "🥓", foto: "img/bbq.jpg",
-      desc: "Carne, panceta crocante, aros de cebolla y barbacoa ahumada." },
-    { id: "crispy", nombre: "Crispy Chicken", precio: 8900, emoji: "🍗", foto: "img/crispy.jpg",
-      desc: "Pollo crocante, coleslaw, pickles y mayo picante." },
-    { id: "papas", nombre: "Papas Cheddar & Bacon", precio: 5400, emoji: "🍟", foto: "img/papas.jpg",
-      desc: "Porción XL de papas con cheddar cremoso y panceta." }
+    { id: "lomito", nombre: "Lomito", precio: 11000, emoji: "", foto: "img/lomito.png",
+      desc: "Carne smash 120g, cheddar, lechuga, tomate." },
+    { id: "merienda", nombre: "Jugo de naranja & Pastafrola", precio: 9800, emoji: "", foto: "img/merienda.png",
+      desc: "Jugos de naranja, pastafrola y tostadas." },
+    { id: "medialunas", nombre: "Medialunas", precio: 4000, emoji: "", foto: "img/medialunas.png",
+      desc: "Medialunas" },
+    { id: "napolitana", nombre: "Napolitana con papas", precio: 12000, emoji: "", foto: "img/napolitana.png",
+      desc: "Milanera napolitana con papas." },
+    { id: "hamburguesa", nombre: "Hamburguesa Completa", precio: 10000, emoji: "", foto: "img/hamburguesa.png",
+      desc: "Carne smash 120g, lechuga, tomate, huevo, fiambre, queso, pepino, cebolla." }
   ]
 };
