@@ -9,9 +9,9 @@ window.NEGOCIO = {
 
   // Los 3 colores de la marca
   colores: {
-    fondo:  "#fafafa",
+    fondo:  "#050505",
     acento: "#e29064",
-    texto:  "#070706"
+    texto:  "#fafaf8"
   },
 
   whatsapp: "5493794860604",        // código país + área + número, sin + ni espacios
