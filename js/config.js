@@ -36,7 +36,7 @@ window.NEGOCIO = {
       desc: "Carne smash 120g, lechuga, tomate, huevo, fiambre, queso, pepino, cebolla." }
   ],
 
-    horariosSemana: ["20:00-00:30", null, "20:00-00:30", "20:00-00:30", "20:00-00:30", "20:00-01:00", "20:00-01:00"], // Dom a Sáb, null = cerrado
+    horariosSemana: ["07:00-05:00", "07:00-05:00", "07:00-05:00", "07:00-05:00", "07:00-05:00", "07:00-05:00", "07:00-05:00"], // Dom a Sáb, null = cerrado
     resenas: {
     puntaje: 4.3, total: 16,
     dist: { 5: 10, 4: 4, 3: 0, 2: 0, 1: 2 },
