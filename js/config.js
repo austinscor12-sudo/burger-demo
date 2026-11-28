@@ -5,7 +5,7 @@
 window.NEGOCIO = {
   nombre: "THE KING (DON JOSE)",
   eslogan: "Hamburgueseria",
-  logo: "🍔",                       // emoji, o ruta de imagen: "img/logo.png"
+  logo: "img/logo.png",                       // emoji, o ruta de imagen: "img/logo.png"
 
   // Los 3 colores de la marca
   colores: {
