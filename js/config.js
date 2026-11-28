@@ -35,4 +35,17 @@ window.NEGOCIO = {
     { id: "hamburguesa", nombre: "Hamburguesa Completa", precio: 10000, emoji: "", foto: "img/hamburguesa.png",
       desc: "Carne smash 120g, lechuga, tomate, huevo, fiambre, queso, pepino, cebolla." }
   ]
+
+    horariosSemana: ["20:00-00:30", null, "20:00-00:30", "20:00-00:30", "20:00-00:30", "20:00-01:00", "20:00-01:00"], // Dom a Sáb, null = cerrado
+    resenas: {
+    puntaje: 4.3, total: 16,
+    dist: { 5: 10, 4: 4, 3: 0, 2: 0, 1: 2 },
+    link: "https://search.google.com/local/writereview?placeid=XXXX",
+    comentarios: [
+      { autor: "Cliente de Google", texto: "Hermoso lugar muy rica las comidas buena atención" },
+      { autor: "J.", texto: "Muy buen servicio y atención" }
+    ]
+  },
+  pagos: ["Efectivo", "Transferencia", "Tarjeta"],
+  extras: [{ n: "Bacon extra", p: 1200 }, { n: "Cheddar extra", p: 900 }, { n: "Huevo frito", p: 800 }]
 };
