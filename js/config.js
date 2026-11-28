@@ -34,7 +34,7 @@ window.NEGOCIO = {
       desc: "Milanera napolitana con papas." },
     { id: "hamburguesa", nombre: "Hamburguesa Completa", precio: 10000, emoji: "", foto: "img/hamburguesa.png",
       desc: "Carne smash 120g, lechuga, tomate, huevo, fiambre, queso, pepino, cebolla." }
-  ]
+  ],
 
     horariosSemana: ["20:00-00:30", null, "20:00-00:30", "20:00-00:30", "20:00-00:30", "20:00-01:00", "20:00-01:00"], // Dom a Sáb, null = cerrado
     resenas: {
