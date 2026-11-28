@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Burger Lab</title>
+<meta name="theme-color" content="#120d0a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><span id="logo"></span><b id="brand"></b></a>
+  <div class="acts">
+    <button class="ghost" id="install" hidden>⬇ Instalar</button>
+    <button class="cartbtn" id="cartBtn" aria-label="Ver pedido">🛍 <b id="cartN">0</b></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="slides" id="slides"></div>
+    <div class="hero-in">
+      <small id="eslogan"></small>
+      <h1 id="hName"></h1>
+      <p id="hDesc"></p>
+      <div class="row"><b id="hPrice"></b><button class="btn" id="hBtn">Pedir ahora</button></div>
+      <div class="dots" id="dots"></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="carta">
+    <h2>La carta</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="wrap" id="info">
+    <h2>Dónde estamos</h2>
+    <div class="info" id="infoBox"></div>
+  </section>
+</main>
+
+<footer id="foot"></footer>
+
+<div class="ov" id="ov"><div class="pn" id="pn"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
